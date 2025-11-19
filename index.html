@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancia Digital</title>
+</head>
+<body>
+    <h1>Mi alcancia Digital</h1>
+    <div id="saldoContenedor">
+        <h2>Saldo total: $ <span id="saldo">0</span></h2>
+    </div>
+    <div>
+        <h3>Seleccion una moneda para depostiar </h3>
+        <button id="btnDepositar" onclick="depositar(1)">$1</button>
+        <button id="btnDepositar" onclick="depositar(2)">$2</button>
+        <button id="btnDepositar" onclick="depositar(5)">$5</button>
+        <button id="btnDepositar" onclick="depositar(10)">$10</button>
+        <button id="btnDepositar" onclick="depositar(20)">$20</button>
+        <button id="btnDepositar" onclick="depositar(50)">$50</button>
+        <button id="btnDepositar" onclick="depositar(100)">$100</button>
+        <button id="btnDepositar" onclick="depositar(200)">$200</button>
+        <button id="btnDepositar" onclick="depositar(500)">$500</button>
+    </div>
+    <div>
+        <h3>Ingrese la cantidad para retirar </h3>
+        <input id="numeroRetiro" type="number">
+        <div>
+            <button id="btnRetirar" >Retirar</button>
+        </div>
+    </div>
+    <div id="historial">
+
+    </div>
+
+
+    <script src="js/miScript.js"></script>
+</body>
+</html>
